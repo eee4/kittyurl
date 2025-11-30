@@ -1,0 +1,6 @@
+[submodule "kittyBE"]
+	path = kittyBE
+	url = https://gitea.7o7.cx/kittyteam/kittyBE.git
+[submodule "kittyFE"]
+	path = kittyFE
+	url = https://gitea.7o7.cx/kittyteam/kittyFE.git
